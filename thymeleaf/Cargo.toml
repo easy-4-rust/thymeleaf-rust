@@ -39,7 +39,7 @@ tracing = "0.1"
 unicode-general-category = "=1.1.0"
 # DTD 验证（XML 模式可选）：content-model automata + attribute defaulting +
 # ID/IDREF + 实体展开防爆。feature gate dtd-validation 控制，零二进制影响。
-oxixml-dtd = { version = "=0.1.2", optional = true }
+oxixml-dtd = { version = "=0.1.3", optional = true }
 ureq = { version = "3.3.0", default-features = false, features = ["rustls"] }
 url = "2.5.8"
 
